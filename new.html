@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎮 محمد جيمز – الموقع الرسمي للألعاب</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      background: linear-gradient(120deg, #1a1a2e, #162447, #1f4068);
+      background-size: 400% 400%;
+      color: #fff;
+      overflow-x: hidden;
+      animation: gradientBG 20s ease infinite;
+    }
+    @keyframes gradientBG {
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+    header {
+      position: fixed; top:0; width:100%;
+      background: rgba(20,20,40,0.95);
+      padding: 20px 0;
+      display: flex; justify-content: space-between; align-items: center;
+      z-index: 999;
+      box-shadow: 0 4px 20px #000;
+    }
+    .logo { font-size:32px; font-weight:bold; margin-left:20px; color:#ff1177; text-shadow: 0 0 15px #ff1177; }
+    nav a { color:#fff; text-decoration:none; margin:0 15px; font-weight:bold; transition:0.3s; }
+    nav a:hover { color:#ff1177; }
+    .section { padding: 100px 25px 50px; margin: 20px auto; max-width:1200px;
+      background: rgba(0,0,0,0.7); border-radius: 25px; box-shadow: 0 0 25px #000;
+    }
+    h2 { color: #ff1177; margin-bottom: 20px; font-size:32px; text-shadow: 0 0 12px #ff1177; text-align:center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+    .game-card {
+      background: #111; border-radius: 20px; overflow:hidden;
+      text-align: center; transition: transform 0.5s, box-shadow 0.5s;
+      position: relative;
+      cursor:pointer;
+      perspective: 1000px;
+    }
+    .game-card img {
+      width: 100%; height: 200px; object-fit: cover;
+      border-radius: 15px;
+      transition: transform 0.5s;
+    }
+    .game-card:hover img { transform: scale(1.1) rotateY(5deg); filter: brightness(1.2); }
+    .game-card h3 { margin:10px 0; color:#ff1177; text-shadow:0 0 8px #ff1177; }
+    .game-card p { color:#ccc; margin:0 10px 10px; }
+    .btn { display: inline-block; margin:10px 0 15px; padding:10px 20px; background:#ff1177; color:#fff; border-radius:12px; text-decoration:none; transition:0.3s; font-weight:bold; }
+    .btn:hover { background:#ff4499; }
+    form input, form textarea { width:100%; padding:12px; border-radius:12px; border:none; margin-bottom:12px; background:#222; color:#fff; }
+    button.toggle-btn { position:fixed; bottom:20px; left:20px; z-index:999; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🎮 محمد جيمز</div>
+  <nav>
+    <a href="#about">عن محمد</a>
+    <a href="#free-games">ألعاب مجانية</a>
+    <a href="#light-games">ألعاب خفيفة</a>
+    <a href="#online-games">أونلاين</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<section class="section" id="about">
+  <h2>من هو محمد؟</h2>
+  <p style="text-align:center;">محمد عاشق الألعاب وصانع محتوى يقدم أفضل الألعاب المجانية والخفيفة والأونلاين لمحبي الألعاب. 🌟</p>
+</section>
+
+<section class="section" id="free-games">
+  <h2>أفضل الألعاب المجانية</h2>
+  <div class="grid">
+    <div class="game-card">
+      <img src="https://cdn2.unrealengine.com/Fortnite%2Fblog%2Fbanner%2Fv13_Fortnite_Blog_Thumbnail-1920x1080-0413bb3e107c0fc8c592e04250c2c3aa05f0a1b5.jpg" alt="Fortnite">
+      <h3>Fortnite</h3>
+      <p>أشهر لعبة باتل رويال مجانية بالكامل.</p>
+      <a class="btn" href="https://www.epicgames.com/store/en-US/p/fortnite" target="_blank">تحميل مجاني</a>
+    </div>
+    <div class="game-card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/9/99/Valorant_cover_art.jpg" alt="Valorant">
+      <h3>Valorant</h3>
+      <p>أفضل لعبة شوتر مجانية 5 ضد 5.</p>
+      <a class="btn" href="https://playvalorant.com" target="_blank">تحميل مجاني</a>
+    </div>
+    <div class="game-card">
+      <img src="https://cdn2.unrealengine.com/rocket-league-epic-games-store-1920x1080-4c1b6c0203b9.jpg" alt="Rocket League">
+      <h3>Rocket League</h3>
+      <p>كرة قدم بالسيارات — مجانية!</p>
+      <a class="btn" href="https://www.epicgames.com/store/p/rocket-league" target="_blank">تحميل مجاني</a>
+    </div>
+    <div class="game-card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/f/f3/Path_of_Exile_cover.jpg" alt="Path of Exile">
+      <h3>Path of Exile</h3>
+      <p>لعبة آر بي جي مجانية رائعة.</p>
+      <a class="btn" href="https://www.pathofexile.com/" target="_blank">تحميل مجاني</a>
+    </div>
+    <div class="game-card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/e/e3/Warframe_cover.jpg" alt="Warframe">
+      <h3>Warframe</h3>
+      <p>لعبة تصويب مجانية على الإنترنت.</p>
+      <a class="btn" href="https://www.warframe.com/" target="_blank">تحميل مجاني</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="light-games">
+  <h2>ألعاب الكمبيوتر الخفيفة</h2>
+  <div class="grid">
+    <div class="game-card">
+      <img src="https://www.mobygames.com/images/covers/l/22750-need-for-speed-most-wanted-windows-front-cover.jpg" alt="NFS Most Wanted">
+      <h3>NFS Most Wanted</h3>
+      <p>أشهر ألعاب السباق الخفيفة.</p>
+      <a class="btn" href="https://oldgamesdownload.com/need-for-speed-most-wanted/" target="_blank">تحميل</a>
+    </div>
+    <div class="game-card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/4/44/GTA_San_Andreas_cover.png" alt="GTA San Andreas">
+      <h3>GTA San Andreas</h3>
+      <p>الأخف والأشهر عالم مفتوح.</p>
+      <a class="btn" href="https://oldgamesdownload.com/grand-theft-auto-san-andreas/" target="_blank">تحميل</a>
+    </div>
+    <div class="game-card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/2/2b/Minecraft_cover.png" alt="Minecraft">
+      <h3>Minecraft Classic</h3>
+      <p>نسخة مجانية وخفيفة من ماين كرافت.</p>
+      <a class="btn" href="https://classic.minecraft.net/" target="_blank">العب الآن</a>
+    </div>
+    <div class="game-card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/3/3b/Stardew_Valley_cover.jpg" alt="Stardew Valley">
+      <h3>Stardew Valley Demo</h3>
+      <p>نسخة مجانية تجريبية من لعبة الزراعة.</p>
+      <a class="btn" href="https://www.stardewvalley.net/" target="_blank">تحميل تجريبي</a>
+    </div>
+    <div class="game-card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/f/fc/Among_Us_cover.png" alt="Among Us">
+      <h3>Among Us</h3>
+      <p>لعبة خفيفة ممتعة متعددة اللاعبين.</p>
+      <a class="btn" href="https://innersloth.com/gameAmongUs.php" target="_blank">تحميل مجاني</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="online-games">
+  <h2>ألعاب أونلاين بدون تحميل</h2>
+  <div class="grid">
+    <div class="game-card">
+      <img src="https://images.chesscomfiles.com/uploads/v1/images_users/tiny_mce/1234567890/Chess_Online.jpg" alt="Chess Online">
+      <h3>Chess Online</h3>
+      <p>شطرنج مباشر ضد لاعبين.</p>
+      <a class="btn" href="https://www.chess.com/play" target="_blank">ابدأ اللعب</a>
+    </div>
+    <div class="game-card">
+      <img src="https://cdn1.1v1lol.com/assets/images/thumbnail.jpg" alt="1v1.LOL">
+      <h3>1v1.LOL</h3>
+      <p>تشبه فورتنايت بدون تحميل.</p>
+      <a class="btn" href="https://1v1.lol/" target="_blank">ابدأ اللعب</a>
+    </div>
+    <div class="game-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Agar.io_screenshot.png" alt="Agar.io">
+      <h3>Agar.io</h3>
+      <p>لعبة ممتعة على المتصفح مباشرة.</p>
+      <a class="btn" href="https://agar.io/" target="_blank">العب الآن</a>
+    </div>
+    <div class="game-card">
+      <img src="https://upload.wikimedia.org/wikipedia/en/f/f4/Slither.io_cover.png" alt="Slither.io">
+      <h3>Slither.io</h3>
+      <p>لعبة خفيفة على المتصفح، ممتعة جداً.</p>
+      <a class="btn" href="https://slither.io/" target="_blank">العب الآن</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2>📩 تواصل مع محمد</h2>
+  <form>
+    <input type="text" placeholder="اسمك">
+    <textarea placeholder="رسالتك"></textarea>
+    <button class="btn">إرسال</button>
+  </form>
+</section>
+
+<script>
+  function toggleMode(){
+    const body = document.body;
+    if(body.style.background.includes('linear-gradient')){
+      body.style.background = 'url(https://i.imgur.com/5Xc6C9X.jpg) no-repeat center center fixed';
+      body.style.backgroundSize = 'cover';
+      body.style.color = 'white';
+    } else {
+      body.style.background = 'linear-gradient(120deg, #1a1a2e, #162447, #1f4068)';
+      body.style.color = 'white';
+    }
+  }
+</script>
+<button onclick="toggleMode()" class="btn toggle-btn">وضع ليلي/نهاري</button>
+
+</body>
+</html>
